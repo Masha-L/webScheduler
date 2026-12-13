@@ -17,7 +17,7 @@ import '../styles.css'
  */
 class App extends Component {
   // Initialize state
-  state : {};
+  state = {};
 
   // Set state right before rendering this component
   componentWillMount()

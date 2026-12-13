@@ -39,7 +39,7 @@ class ScheduleOption extends Component {
          <button className= "button schedule-button" onClick = {this.handleClick}> {this.state.isOpen ? 'Show less' :'Show more'}</button>
          <p/>
         {this.state.scheduleNum !== 0 ? <button className= "button schedule-button" onClick = {this.getPrev}> {"<< "} </button> : null}
-        {this.state.scheduleNum !== this.props.scheduleGroup.length-1 ? <button className= "button schedule-button" onClick = {this.getNext}>  >> </button> : null}
+        {this.state.scheduleNum !== this.props.scheduleGroup.length-1 ? <button className= "button schedule-button" onClick = {this.getNext}>  &gt;&gt; </button> : null}
         </div>
 
       );
